@@ -43,7 +43,7 @@ Robotics & immersive  ROS 2 | Unity | Pygame | Meta Quest 3 | Interbotix
 AI & computer vision  YOLOv8 | Whisper | Gemini | Ollama | Supertonic
 Web & backend         React | Next.js | Spring Boot | Flask | Node.js | WebSockets
 Data & cloud          AWS | Supabase | MySQL | PostgreSQL | MongoDB
-Tools                 Git | GitHub | Maven | JavaFX | JUnit | Mockito | Linux | NetBird
+Tools                 Git | GitHub | Maven | JavaFX | JUnit | Mockito | Linux | NetBird | TailScale
 ```
 
 ## Beyond the code
