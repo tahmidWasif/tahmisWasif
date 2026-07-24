@@ -20,9 +20,9 @@ My current work spans multiplayer VR training, secure robot teleoperation, local
 
 ## Currently building
 
-- **VR de-escalation training:** developing Unity and C# systems for a federally funded, Meta Quest 3 training environment. I am prototyping multiplayer scenarios and integrating a fully local conversational-AI pipeline with Whisper, an Ollama-hosted Gemma model, and Supertonic voice synthesis.
+- **[VR de-escalation training](https://mdtahmidwasif.dev/work/vr-deescalation-training):** developing Unity and C# systems for a federally funded, Meta Quest 3 training environment. I am prototyping multiplayer scenarios and integrating a fully local conversational-AI pipeline with Whisper, an Ollama-hosted Gemma model, and Supertonic voice synthesis.
 - **[Secure robot teleoperation](https://mdtahmidwasif.dev/work/robot-teleoperation):** connecting a Windows DualShock 4 controller to an Ubuntu/ROS 2 robotic-arm stack over NetBird and UDP. The Python bridge includes HMAC-SHA256 authentication, replay protection, a dead-man control, configurable mappings, fail-safe timeouts, and automated tests.
-- **RoboMaster computer vision:** building an end-to-end YOLOv8n detection pipeline from annotated competition footage and translating target offsets into C++ turret yaw and pitch commands.
+- **[RoboMaster computer vision](https://mdtahmidwasif.dev/work/robomaster-enemy-detection):** building an end-to-end YOLOv8n detection pipeline from annotated competition footage and translating target offsets into C++ turret yaw and pitch commands.
 
 ## Featured projects
 
