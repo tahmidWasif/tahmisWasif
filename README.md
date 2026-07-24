@@ -18,12 +18,10 @@ I am an Honors Computer Science student at **The University of Texas at Arlingto
 
 My current work spans multiplayer VR training, secure robot teleoperation, local conversational AI, and real-time computer vision. I am also a Presidential Scholar, undergraduate researcher, and software team lead.
 
-**Seeking Summer 2027 software engineering opportunities.**
-
 ## Currently building
 
 - **VR de-escalation training:** developing Unity and C# systems for a federally funded, Meta Quest 3 training environment. I am prototyping multiplayer scenarios and integrating a fully local conversational-AI pipeline with Whisper, an Ollama-hosted Gemma model, and Supertonic voice synthesis.
-- **[Secure robot teleoperation](https://github.com/tahmidWasif/dualshock-netbird-teleop):** connecting a Windows DualShock 4 controller to an Ubuntu/ROS 2 robotic-arm stack over NetBird and UDP. The Python bridge includes HMAC-SHA256 authentication, replay protection, a dead-man control, configurable mappings, fail-safe timeouts, and automated tests.
+- **[Secure robot teleoperation](https://mdtahmidwasif.dev/work/robot-teleoperation):** connecting a Windows DualShock 4 controller to an Ubuntu/ROS 2 robotic-arm stack over NetBird and UDP. The Python bridge includes HMAC-SHA256 authentication, replay protection, a dead-man control, configurable mappings, fail-safe timeouts, and automated tests.
 - **RoboMaster computer vision:** building an end-to-end YOLOv8n detection pipeline from annotated competition footage and translating target offsets into C++ turret yaw and pitch commands.
 
 ## Featured projects
@@ -34,7 +32,7 @@ My current work spans multiplayer VR training, secure robot teleoperation, local
 | [CompanionAI](https://github.com/tahmidWasif/ai-robot-pet) | Voice-controlled Raspberry Pi companion built by a three-person HackUTA 7 team. I developed Supabase authentication, protected React routes, and device-aware microphone controls. | React, Vite, Supabase, Flask, Gemini, Raspberry Pi |
 | [ToDo-Rails](https://github.com/tahmidWasif/ToDo-Rails) | Full-stack task manager with secure accounts, validated task workflows, dashboard summaries, MySQL persistence, unit tests, and AWS EC2 deployment testing. | Java 21, Spring Boot, Spring Security, Thymeleaf, MySQL |
 | [Community Skill Mentorship Platform](https://github.com/tahmidWasif/community-skill-mentorship-platform) | Modular C application with learner, mentor, and administrator workflows, file-backed records, validation, and peer-to-peer UDP chat. | C, Winsock2, UDP, File I/O |
-| [Secure Robot Teleoperation](https://github.com/tahmidWasif/dualshock-netbird-teleop) | Cross-platform controller bridge that safely relays authenticated input to an Interbotix VX300S through ROS 2. | Python, Pygame, ROS 2, NetBird, UDP |
+| [Secure Robot Teleoperation](https://mdtahmidwasif.dev/work/robot-teleoperation) | Cross-platform controller bridge that safely relays authenticated input to an Interbotix VX300S through ROS 2. | Python, Pygame, ROS 2, NetBird, UDP |
 | [Portfolio](https://mdtahmidwasif.dev) | Project case studies covering my research, engineering decisions, contributions, and results. | Next.js, TypeScript, React, Tailwind CSS |
 
 ## Technical toolkit
